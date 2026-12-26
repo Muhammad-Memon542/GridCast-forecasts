@@ -1,10 +1,10 @@
 # GridCast live scorecard
 
-Generated 2026-12-26T14:05:56+00:00. Published days: 70; scored: 69.
+Generated 2026-12-26T19:20:41+00:00. Published days: 70; scored: 70.
 Day-ahead Ontario Zonal Price forecasts issued 09:00 Toronto time the day before.
 
 | Window | Days | CRPS | MAE ($/MWh) | 80% coverage | 90% coverage |
 | --- | --- | --- | --- | --- | --- |
-| Last 7 days | 7 | 2.142 | 6.60 | 0.851 | 0.970 |
-| Last 30 days | 30 | 2.447 | 7.35 | 0.822 | 0.926 |
-| Since start | 69 | 3.064 | 9.06 | 0.798 | 0.908 |
+| Last 7 days | 7 | 2.111 | 6.42 | 0.857 | 0.970 |
+| Last 30 days | 30 | 2.381 | 7.13 | 0.826 | 0.928 |
+| Since start | 70 | 3.043 | 8.99 | 0.801 | 0.909 |
